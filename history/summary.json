@@ -82,16 +82,16 @@
     "url": "https://api.legisbox.fr/health/redis",
     "icon": "https://icons.duckduckgo.com/ip3/api.legisbox.fr.ico",
     "slug": "api-redis",
-    "status": "degraded",
+    "status": "up",
     "uptime": "75.54%",
-    "uptimeDay": "40.34%",
-    "uptimeWeek": "50.26%",
+    "uptimeDay": "40.30%",
+    "uptimeWeek": "50.25%",
     "uptimeMonth": "57.39%",
     "uptimeYear": "75.54%",
     "time": 565,
-    "timeDay": 588,
-    "timeWeek": 649,
-    "timeMonth": 564,
+    "timeDay": 550,
+    "timeWeek": 640,
+    "timeMonth": 563,
     "timeYear": 565,
     "dailyMinutesDown": {
       "2026-09-30": 413,
@@ -153,7 +153,7 @@
       "2026-11-28": 987,
       "2026-11-29": 895,
       "2026-11-30": 434,
-      "2026-12-01": 859
+      "2026-12-01": 860
     }
   },
   {

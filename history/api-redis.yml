@@ -1,7 +1,7 @@
 url: https://api.legisbox.fr/health/redis
-status: up
+status: degraded
 code: 200
-responseTime: 415
-lastUpdated: 2026-12-08T02:30:07.441Z
+responseTime: 534
+lastUpdated: 2026-12-08T13:38:37.658Z
 startTime: 2026-08-25T21:27:38.624Z
 generator: Upptime <https://github.com/upptime/upptime>
